@@ -372,6 +372,52 @@ button:focus-visible {
   padding: 26px;
 }
 
+.hero-profile-banner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.hero-portrait {
+  width: 84px;
+  height: 84px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  object-position: center 15%;
+  border: 2px solid rgba(45, 212, 191, 0.45);
+  background: var(--petrol-900);
+  flex-shrink: 0;
+}
+
+.hero-profile-info {
+  min-width: 0;
+}
+
+.hero-profile-name {
+  margin: 0 0 2px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink-on-dark);
+  letter-spacing: -0.01em;
+}
+
+.hero-profile-sub {
+  margin: 0 0 4px;
+  font-size: 0.86rem;
+  color: var(--ink-muted-dark);
+}
+
+.hero-profile-lang {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
 .panel-header {
   display: flex;
   align-items: center;
